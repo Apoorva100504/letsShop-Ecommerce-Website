@@ -1,0 +1,964 @@
+{
+  "categories": [
+    {
+      "name": "Electronics",
+      "description": "Latest gadgets, smartphones, laptops, tablets, and electronic accessories for modern living and productivity.",
+      "image_url": "/home/ubuntu/upload/search_images/CLd0Hr1VLmEF.jpg",
+      "products": [
+        {
+          "name": "iPhone 15 Pro Max",
+          "description": "Apple's flagship smartphone with A17 Pro chip, titanium design, and advanced camera system for professional photography.",
+          "price": 1199.99,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500"
+        },
+        {
+          "name": "Samsung Galaxy S24 Ultra",
+          "description": "Premium Android smartphone with S Pen, 200MP camera, and AI-powered features for ultimate productivity.",
+          "price": 1299.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500"
+        },
+        {
+          "name": "MacBook Pro 16-inch",
+          "description": "Powerful laptop with M3 Max chip, Liquid Retina XDR display, and all-day battery life for professionals.",
+          "price": 2499.99,
+          "quantity": 25,
+          "image_url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500"
+        },
+        {
+          "name": "Dell XPS 13",
+          "description": "Ultra-portable Windows laptop with InfinityEdge display and premium build quality for business users.",
+          "price": 1299.99,
+          "quantity": 30,
+          "image_url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+        },
+        {
+          "name": "iPad Pro 12.9-inch",
+          "description": "Professional tablet with M2 chip, Liquid Retina XDR display, and Apple Pencil support for creative work.",
+          "price": 1099.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500"
+        },
+        {
+          "name": "Sony WH-1000XM5",
+          "description": "Industry-leading noise canceling wireless headphones with exceptional sound quality and comfort.",
+          "price": 399.99,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+        },
+        {
+          "name": "AirPods Pro 2nd Gen",
+          "description": "Apple's premium wireless earbuds with active noise cancellation and spatial audio technology.",
+          "price": 249.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=500"
+        },
+        {
+          "name": "Nintendo Switch OLED",
+          "description": "Hybrid gaming console with vibrant OLED screen for portable and docked gaming experiences.",
+          "price": 349.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500"
+        },
+        {
+          "name": "Samsung 55-inch 4K Smart TV",
+          "description": "Crystal UHD smart TV with HDR support and built-in streaming apps for entertainment.",
+          "price": 799.99,
+          "quantity": 20,
+          "image_url": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500"
+        },
+        {
+          "name": "Canon EOS R6 Mark II",
+          "description": "Full-frame mirrorless camera with advanced autofocus and 4K video recording capabilities.",
+          "price": 2499.99,
+          "quantity": 15,
+          "image_url": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=500"
+        },
+        {
+          "name": "Apple Watch Series 9",
+          "description": "Advanced smartwatch with health monitoring, fitness tracking, and seamless iPhone integration.",
+          "price": 399.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=500"
+        },
+        {
+          "name": "Kindle Paperwhite",
+          "description": "Waterproof e-reader with high-resolution display and weeks of battery life for book lovers.",
+          "price": 139.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Bose SoundLink Revolve+",
+          "description": "Portable Bluetooth speaker with 360-degree sound and water-resistant design for outdoor use.",
+          "price": 299.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
+        },
+        {
+          "name": "GoPro Hero 12 Black",
+          "description": "Action camera with 5.3K video recording, HyperSmooth stabilization, and rugged waterproof design.",
+          "price": 499.99,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500"
+        },
+        {
+          "name": "Anker PowerCore 10000",
+          "description": "Compact portable charger with fast charging technology and universal device compatibility.",
+          "price": 29.99,
+          "quantity": 150,
+          "image_url": "https://images.unsplash.com/photo-1609592806955-d3c1b508e8a4?w=500"
+        },
+        {
+          "name": "Logitech MX Master 3S",
+          "description": "Advanced wireless mouse with precision tracking and customizable buttons for productivity.",
+          "price": 99.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500"
+        },
+        {
+          "name": "Razer DeathAdder V3",
+          "description": "High-performance gaming mouse with ergonomic design and precise optical sensor technology.",
+          "price": 89.99,
+          "quantity": 65,
+          "image_url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=500"
+        },
+        {
+          "name": "SteelSeries Arctis 7P",
+          "description": "Wireless gaming headset with lossless audio, comfortable design, and long battery life.",
+          "price": 149.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1599669454699-248893623440?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Fashion & Clothing",
+      "description": "Trendy apparel, shoes, accessories, and fashion items for men, women, and children of all ages.",
+      "image_url": "/home/ubuntu/upload/search_images/aNMtBzOGLPbI.png",
+      "products": [
+        {
+          "name": "Levi's 501 Original Jeans",
+          "description": "Classic straight-leg denim jeans with authentic vintage styling and durable construction for everyday wear.",
+          "price": 89.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+        },
+        {
+          "name": "Nike Air Force 1",
+          "description": "Iconic basketball sneakers with classic white leather design and comfortable Air-Sole cushioning.",
+          "price": 110.00,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500"
+        },
+        {
+          "name": "Adidas Ultraboost 22",
+          "description": "Premium running shoes with responsive Boost midsole and Primeknit upper for ultimate comfort.",
+          "price": 180.00,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500"
+        },
+        {
+          "name": "Champion Reverse Weave Hoodie",
+          "description": "Heavyweight cotton hoodie with iconic logo and comfortable fit for casual streetwear style.",
+          "price": 65.00,
+          "quantity": 95,
+          "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500"
+        },
+        {
+          "name": "Ray-Ban Aviator Sunglasses",
+          "description": "Classic pilot-style sunglasses with metal frame and UV protection for timeless fashion appeal.",
+          "price": 154.00,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500"
+        },
+        {
+          "name": "Patagonia Better Sweater Jacket",
+          "description": "Eco-friendly fleece jacket made from recycled polyester with classic outdoor styling and warmth.",
+          "price": 139.00,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=500"
+        },
+        {
+          "name": "Uniqlo Heattech Long Sleeve",
+          "description": "Innovative thermal underwear with moisture-wicking technology for warmth and comfort in cold weather.",
+          "price": 19.90,
+          "quantity": 200,
+          "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+        },
+        {
+          "name": "Zara Tailored Blazer",
+          "description": "Modern business blazer with structured shoulders and contemporary fit for professional occasions.",
+          "price": 89.95,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500"
+        },
+        {
+          "name": "H&M Organic Cotton T-Shirt",
+          "description": "Sustainable basic tee made from organic cotton with comfortable fit and various color options.",
+          "price": 12.99,
+          "quantity": 300,
+          "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+        },
+        {
+          "name": "Converse Chuck Taylor All Star",
+          "description": "Timeless canvas sneakers with rubber toe cap and classic high-top design for casual wear.",
+          "price": 65.00,
+          "quantity": 110,
+          "image_url": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500"
+        },
+        {
+          "name": "Calvin Klein Underwear Set",
+          "description": "Premium cotton underwear with modern fit and iconic waistband design for everyday comfort.",
+          "price": 45.00,
+          "quantity": 150,
+          "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500"
+        },
+        {
+          "name": "North Face Puffer Jacket",
+          "description": "Insulated winter jacket with down filling and water-resistant shell for outdoor adventures.",
+          "price": 249.00,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=500"
+        },
+        {
+          "name": "Vans Old Skool Sneakers",
+          "description": "Skateboarding shoes with signature side stripe and durable canvas and suede construction.",
+          "price": 65.00,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500"
+        },
+        {
+          "name": "Tommy Hilfiger Polo Shirt",
+          "description": "Classic cotton polo with embroidered logo and timeless preppy styling for smart casual wear.",
+          "price": 59.50,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+        },
+        {
+          "name": "Lululemon Align Leggings",
+          "description": "High-performance yoga pants with buttery-soft fabric and four-way stretch for active lifestyle.",
+          "price": 128.00,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1506629905607-d9c36e0a3e3d?w=500"
+        },
+        {
+          "name": "Gucci Leather Belt",
+          "description": "Luxury leather belt with iconic double G buckle and premium Italian craftsmanship.",
+          "price": 450.00,
+          "quantity": 25,
+          "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+        },
+        {
+          "name": "Cashmere Scarf",
+          "description": "Soft cashmere scarf with elegant design and luxurious feel for sophisticated winter styling.",
+          "price": 89.00,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=500"
+        },
+        {
+          "name": "Denim Jacket",
+          "description": "Classic blue denim jacket with vintage wash and timeless styling for layering outfits.",
+          "price": 79.99,
+          "quantity": 65,
+          "image_url": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Home & Garden",
+      "description": "Furniture, home decor, gardening tools, plants, and everything needed to create beautiful living spaces.",
+      "image_url": "/home/ubuntu/upload/search_images/f7o3RogMWVPa.jpg",
+      "products": [
+        {
+          "name": "IKEA MALM Bed Frame",
+          "description": "Modern wooden bed frame with clean lines and adjustable bed sides for contemporary bedroom design.",
+          "price": 179.00,
+          "quantity": 30,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Philips Hue Smart Bulbs",
+          "description": "Color-changing LED smart bulbs with app control and voice assistant compatibility for ambient lighting.",
+          "price": 49.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Monstera Deliciosa Plant",
+          "description": "Popular indoor plant with large split leaves that adds tropical vibes to any living space.",
+          "price": 35.00,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1545241047-6083a3684587?w=500"
+        },
+        {
+          "name": "KitchenAid Stand Mixer",
+          "description": "Professional-grade stand mixer with multiple attachments for baking and cooking enthusiasts.",
+          "price": 379.99,
+          "quantity": 25,
+          "image_url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500"
+        },
+        {
+          "name": "Dyson V15 Detect Vacuum",
+          "description": "Cordless vacuum cleaner with laser dust detection and powerful suction for deep cleaning.",
+          "price": 749.99,
+          "quantity": 20,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Ceramic Dinnerware Set",
+          "description": "16-piece ceramic dinnerware set with modern design and dishwasher-safe construction.",
+          "price": 89.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500"
+        },
+        {
+          "name": "Memory Foam Mattress",
+          "description": "Queen-size memory foam mattress with cooling gel layer for comfortable and supportive sleep.",
+          "price": 599.99,
+          "quantity": 15,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Garden Tool Set",
+          "description": "Complete gardening kit with hand tools, gloves, and storage bag for outdoor plant care.",
+          "price": 45.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500"
+        },
+        {
+          "name": "Throw Pillow Set",
+          "description": "Decorative throw pillows with removable covers in various colors and patterns for home styling.",
+          "price": 29.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Essential Oil Diffuser",
+          "description": "Ultrasonic aromatherapy diffuser with LED lights and timer settings for relaxation and wellness.",
+          "price": 39.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Outdoor String Lights",
+          "description": "Weatherproof LED string lights for patio, garden, and outdoor entertainment areas.",
+          "price": 24.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Bamboo Cutting Board Set",
+          "description": "Eco-friendly bamboo cutting boards in multiple sizes with antimicrobial properties.",
+          "price": 34.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500"
+        },
+        {
+          "name": "Area Rug 8x10",
+          "description": "Modern geometric area rug with soft texture and stain-resistant material for living rooms.",
+          "price": 199.99,
+          "quantity": 25,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Wall Mirror Set",
+          "description": "Decorative wall mirrors in various shapes and sizes to enhance room lighting and space.",
+          "price": 79.99,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Herb Garden Kit",
+          "description": "Indoor herb growing kit with seeds, pots, and soil for fresh herbs year-round.",
+          "price": 19.99,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1545241047-6083a3684587?w=500"
+        },
+        {
+          "name": "Blackout Curtains",
+          "description": "Thermal insulated blackout curtains with noise reduction and energy-saving properties.",
+          "price": 49.99,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        },
+        {
+          "name": "Coffee Table",
+          "description": "Modern glass-top coffee table with wooden legs and storage shelf for living room furniture.",
+          "price": 249.99,
+          "quantity": 20,
+          "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Toys & Games",
+      "description": "Fun toys, educational games, puzzles, and entertainment items for children and adults of all ages.",
+      "image_url": "/home/ubuntu/upload/search_images/ydkAerZaBf7x.jpg",
+      "products": [
+        {
+          "name": "LEGO Creator Expert Set",
+          "description": "Advanced building set with detailed instructions for creating architectural landmarks and vehicles.",
+          "price": 199.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Monopoly Board Game",
+          "description": "Classic property trading board game for family entertainment and strategic thinking development.",
+          "price": 24.99,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Teddy Bear Plush Toy",
+          "description": "Soft and cuddly teddy bear made from hypoallergenic materials for children's comfort and play.",
+          "price": 19.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?w=500"
+        },
+        {
+          "name": "Rubik's Cube 3x3",
+          "description": "Original 3x3 speed cube puzzle for brain training and problem-solving skill development.",
+          "price": 12.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Remote Control Drone",
+          "description": "Beginner-friendly quadcopter drone with HD camera and stable flight controls for aerial photography.",
+          "price": 89.99,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500"
+        },
+        {
+          "name": "Jigsaw Puzzle 1000 Pieces",
+          "description": "Challenging landscape puzzle with high-quality pieces for relaxing and meditative assembly experience.",
+          "price": 16.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Action Figure Set",
+          "description": "Collectible superhero action figures with articulated joints and authentic costume details.",
+          "price": 34.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?w=500"
+        },
+        {
+          "name": "Educational Science Kit",
+          "description": "STEM learning kit with experiments and activities to explore chemistry, physics, and biology concepts.",
+          "price": 49.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Wooden Building Blocks",
+          "description": "Natural wooden blocks in various shapes and sizes for creative construction and imaginative play.",
+          "price": 29.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+        },
+        {
+          "name": "Chess Set",
+          "description": "Classic wooden chess set with carved pieces and folding board for strategic gameplay.",
+          "price": 39.99,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Art Supply Kit",
+          "description": "Complete drawing and painting set with pencils, markers, paints, and sketchbook for young artists.",
+          "price": 24.99,
+          "quantity": 65,
+          "image_url": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=500"
+        },
+        {
+          "name": "Remote Control Car",
+          "description": "High-speed RC car with rechargeable battery and responsive controls for outdoor racing fun.",
+          "price": 59.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500"
+        },
+        {
+          "name": "Dollhouse Furniture Set",
+          "description": "Miniature furniture collection for dollhouses with realistic details and accessories.",
+          "price": 32.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?w=500"
+        },
+        {
+          "name": "Magic 8-Ball",
+          "description": "Classic fortune-telling toy with mystical answers for entertainment and decision-making fun.",
+          "price": 9.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+        },
+        {
+          "name": "Nerf Blaster",
+          "description": "Foam dart blaster with rapid-fire action and safety features for active outdoor play.",
+          "price": 19.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?w=500"
+        },
+        {
+          "name": "Musical Keyboard",
+          "description": "Electronic keyboard with multiple sounds, rhythms, and learning modes for musical education.",
+          "price": 79.99,
+          "quantity": 30,
+          "image_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Books & Media",
+      "description": "Books, e-books, audiobooks, movies, music, and educational content for learning and entertainment.",
+      "image_url": "/home/ubuntu/upload/search_images/LgGFBEPhle4b.jpg",
+      "products": [
+        {
+          "name": "The Great Gatsby",
+          "description": "F. Scott Fitzgerald's classic American novel about the Jazz Age and the American Dream.",
+          "price": 12.99,
+          "quantity": 150,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Harry Potter Complete Series",
+          "description": "J.K. Rowling's magical seven-book series in a beautiful hardcover box set collection.",
+          "price": 89.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "National Geographic Magazine",
+          "description": "Annual subscription to the world's premier magazine for science, exploration, and photography.",
+          "price": 39.99,
+          "quantity": 200,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Atomic Habits",
+          "description": "James Clear's bestselling guide to building good habits and breaking bad ones for personal growth.",
+          "price": 16.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "The Lord of the Rings Trilogy",
+          "description": "J.R.R. Tolkien's epic fantasy trilogy in a deluxe illustrated edition with maps and appendices.",
+          "price": 49.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Cookbook: Salt Fat Acid Heat",
+          "description": "Samin Nosrat's award-winning cookbook teaching the four fundamental elements of good cooking.",
+          "price": 24.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Vinyl Record: Abbey Road",
+          "description": "The Beatles' iconic album on 180-gram vinyl with remastered audio and original artwork.",
+          "price": 34.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500"
+        },
+        {
+          "name": "Sapiens: A Brief History",
+          "description": "Yuval Noah Harari's fascinating exploration of human history and civilization development.",
+          "price": 18.99,
+          "quantity": 95,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Marvel Comics Collection",
+          "description": "Essential Marvel superhero comics featuring Spider-Man, X-Men, and Avengers storylines.",
+          "price": 29.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Learn Python Programming",
+          "description": "Comprehensive guide to Python programming for beginners with practical examples and exercises.",
+          "price": 39.99,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "The Art of War",
+          "description": "Sun Tzu's ancient Chinese military treatise on strategy and tactics for business and life.",
+          "price": 9.99,
+          "quantity": 110,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Audible Audiobook Credit",
+          "description": "Monthly credit for any audiobook on Audible platform with professional narration.",
+          "price": 14.95,
+          "quantity": 500,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Photography Masterclass",
+          "description": "Complete guide to digital photography with techniques for composition, lighting, and editing.",
+          "price": 34.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Shakespeare Complete Works",
+          "description": "Comprehensive collection of William Shakespeare's plays and sonnets in annotated edition.",
+          "price": 19.99,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        },
+        {
+          "name": "Meditation and Mindfulness",
+          "description": "Practical guide to meditation techniques and mindfulness practices for stress reduction.",
+          "price": 16.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Sports & Fitness",
+      "description": "Exercise equipment, sportswear, outdoor gear, and fitness accessories for active lifestyle enthusiasts.",
+      "image_url": "/home/ubuntu/upload/search_images/kPDFqWeI9UHq.jpg",
+      "products": [
+        {
+          "name": "Yoga Mat Premium",
+          "description": "Non-slip yoga mat with extra cushioning and eco-friendly materials for comfortable practice.",
+          "price": 49.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1506629905607-d9c36e0a3e3d?w=500"
+        },
+        {
+          "name": "Adjustable Dumbbells",
+          "description": "Space-saving adjustable dumbbell set with quick weight change system for home workouts.",
+          "price": 299.99,
+          "quantity": 25,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Running Shoes",
+          "description": "Lightweight running shoes with responsive cushioning and breathable mesh upper for distance running.",
+          "price": 129.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500"
+        },
+        {
+          "name": "Resistance Bands Set",
+          "description": "Complete resistance band kit with multiple resistance levels and door anchor for strength training.",
+          "price": 24.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Protein Powder",
+          "description": "Whey protein supplement with essential amino acids for muscle recovery and growth support.",
+          "price": 39.99,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Basketball",
+          "description": "Official size basketball with composite leather cover for indoor and outdoor play.",
+          "price": 29.99,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500"
+        },
+        {
+          "name": "Fitness Tracker Watch",
+          "description": "Advanced fitness tracker with heart rate monitoring, GPS, and smartphone connectivity.",
+          "price": 199.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500"
+        },
+        {
+          "name": "Tennis Racket",
+          "description": "Professional tennis racket with graphite frame and comfortable grip for competitive play.",
+          "price": 149.99,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500"
+        },
+        {
+          "name": "Foam Roller",
+          "description": "High-density foam roller for muscle recovery, injury prevention, and myofascial release therapy.",
+          "price": 34.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Swimming Goggles",
+          "description": "Anti-fog swimming goggles with UV protection and adjustable straps for competitive swimming.",
+          "price": 19.99,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Hiking Backpack",
+          "description": "Lightweight hiking backpack with multiple compartments and hydration system compatibility.",
+          "price": 89.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500"
+        },
+        {
+          "name": "Exercise Bike",
+          "description": "Stationary exercise bike with adjustable resistance and digital display for cardio workouts.",
+          "price": 399.99,
+          "quantity": 15,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Golf Club Set",
+          "description": "Complete golf club set with driver, irons, wedges, and putter for beginner to intermediate players.",
+          "price": 499.99,
+          "quantity": 20,
+          "image_url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=500"
+        },
+        {
+          "name": "Water Bottle",
+          "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours or hot for 12 hours.",
+          "price": 24.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        },
+        {
+          "name": "Kettlebell Set",
+          "description": "Cast iron kettlebell set with multiple weights for functional strength and conditioning workouts.",
+          "price": 159.99,
+          "quantity": 30,
+          "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Beauty & Personal Care",
+      "description": "Skincare, makeup, hair care, fragrances, and personal hygiene products for self-care and wellness.",
+      "image_url": "/home/ubuntu/upload/search_images/rNUn2iLkUu3w.jpg",
+      "products": [
+        {
+          "name": "Vitamin C Serum",
+          "description": "Anti-aging facial serum with 20% vitamin C for brightening skin and reducing fine lines.",
+          "price": 29.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Moisturizing Face Cream",
+          "description": "Hydrating face cream with hyaluronic acid and SPF 30 protection for daily skincare routine.",
+          "price": 24.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Makeup Brush Set",
+          "description": "Professional makeup brush collection with synthetic bristles and ergonomic handles.",
+          "price": 39.99,
+          "quantity": 65,
+          "image_url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500"
+        },
+        {
+          "name": "Shampoo and Conditioner",
+          "description": "Sulfate-free shampoo and conditioner set for all hair types with natural ingredients.",
+          "price": 19.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Perfume Eau de Parfum",
+          "description": "Long-lasting floral fragrance with notes of jasmine, rose, and vanilla in elegant bottle.",
+          "price": 79.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"
+        },
+        {
+          "name": "Electric Toothbrush",
+          "description": "Rechargeable electric toothbrush with multiple cleaning modes and pressure sensor technology.",
+          "price": 89.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Face Mask Set",
+          "description": "Variety pack of sheet masks with different ingredients for hydration, purifying, and anti-aging.",
+          "price": 16.99,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Hair Styling Tools",
+          "description": "Professional hair straightener and curling iron set with ceramic plates and heat protection.",
+          "price": 69.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Nail Polish Collection",
+          "description": "Set of 12 nail polish colors in trending shades with long-lasting formula and chip resistance.",
+          "price": 34.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500"
+        },
+        {
+          "name": "Sunscreen SPF 50",
+          "description": "Broad-spectrum sunscreen with zinc oxide and titanium dioxide for sensitive skin protection.",
+          "price": 18.99,
+          "quantity": 110,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Body Lotion",
+          "description": "Nourishing body lotion with shea butter and coconut oil for soft and smooth skin.",
+          "price": 14.99,
+          "quantity": 95,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Lip Balm Set",
+          "description": "Natural lip balm collection with beeswax and essential oils in various flavors.",
+          "price": 12.99,
+          "quantity": 130,
+          "image_url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500"
+        },
+        {
+          "name": "Facial Cleanser",
+          "description": "Gentle foaming facial cleanser with salicylic acid for acne-prone and oily skin types.",
+          "price": 22.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Eye Cream",
+          "description": "Anti-aging eye cream with retinol and peptides to reduce dark circles and puffiness.",
+          "price": 49.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        },
+        {
+          "name": "Deodorant Natural",
+          "description": "Aluminum-free natural deodorant with essential oils and long-lasting odor protection.",
+          "price": 9.99,
+          "quantity": 140,
+          "image_url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500"
+        }
+      ]
+    },
+    {
+      "name": "Automotive",
+      "description": "Car accessories, maintenance tools, automotive parts, and vehicle care products for car enthusiasts.",
+      "image_url": "/home/ubuntu/upload/search_images/t3dkz7VeCLr5.jpg",
+      "products": [
+        {
+          "name": "Car Phone Mount",
+          "description": "Magnetic car phone holder with 360-degree rotation and strong suction cup for dashboard mounting.",
+          "price": 19.99,
+          "quantity": 150,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Dash Cam",
+          "description": "HD dashboard camera with night vision, loop recording, and G-sensor for accident protection.",
+          "price": 89.99,
+          "quantity": 45,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Car Vacuum Cleaner",
+          "description": "Portable car vacuum with powerful suction and multiple attachments for interior cleaning.",
+          "price": 39.99,
+          "quantity": 70,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Jump Starter",
+          "description": "Portable car jump starter with USB charging ports and LED flashlight for emergency situations.",
+          "price": 79.99,
+          "quantity": 35,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Car Wax Kit",
+          "description": "Complete car detailing kit with wax, polish, microfiber cloths, and applicator pads.",
+          "price": 29.99,
+          "quantity": 85,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Tire Pressure Gauge",
+          "description": "Digital tire pressure gauge with LCD display and accurate readings for optimal tire maintenance.",
+          "price": 14.99,
+          "quantity": 100,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Car Air Freshener",
+          "description": "Long-lasting car air freshener with natural essential oils and adjustable fragrance intensity.",
+          "price": 7.99,
+          "quantity": 200,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Seat Covers",
+          "description": "Universal car seat covers with waterproof material and easy installation for interior protection.",
+          "price": 49.99,
+          "quantity": 60,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Car Charger",
+          "description": "Dual USB car charger with fast charging technology and LED indicator for multiple devices.",
+          "price": 12.99,
+          "quantity": 120,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Floor Mats",
+          "description": "All-weather rubber floor mats with deep grooves and custom fit for vehicle protection.",
+          "price": 59.99,
+          "quantity": 55,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Emergency Kit",
+          "description": "Roadside emergency kit with tools, first aid supplies, and safety equipment for travel.",
+          "price": 69.99,
+          "quantity": 40,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Bluetooth FM Transmitter",
+          "description": "Wireless FM transmitter for streaming music from phone to car radio with hands-free calling.",
+          "price": 24.99,
+          "quantity": 90,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Windshield Wipers",
+          "description": "Premium windshield wiper blades with all-weather performance and easy installation.",
+          "price": 34.99,
+          "quantity": 75,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "Car Organizer",
+          "description": "Trunk organizer with multiple compartments and collapsible design for storage and organization.",
+          "price": 22.99,
+          "quantity": 80,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        },
+        {
+          "name": "LED Headlight Bulbs",
+          "description": "High-performance LED headlight bulbs with bright white light and long lifespan.",
+          "price": 44.99,
+          "quantity": 50,
+          "image_url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500"
+        }
+      ]
+    }
+  ]
+}
+
